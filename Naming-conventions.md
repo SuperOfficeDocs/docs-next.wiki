@@ -1,8 +1,6 @@
 ## Git
-### Repositories
-### Branches
-### Issues
-### Commit messages
+
+See [conventionalcommits.org](https://www.conventionalcommits.org/en/v1.0.0/)
 
 ## Files
 
